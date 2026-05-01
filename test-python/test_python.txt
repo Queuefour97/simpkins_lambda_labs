@@ -1,0 +1,18 @@
+▶️ Task 3 — Test Python Lambda
+Click Test
+        Create new test event:
+        Name: test-python
+
+Use this JSON:
+
+        {
+          "queryStringParameters": {
+            "name": "Chewbacca"
+          }
+        }
+        
+✅ Expected Result
+    Status: Succeeded
+    Output contains:
+            "Hello Chewbacca from Python!"
+            timestamp

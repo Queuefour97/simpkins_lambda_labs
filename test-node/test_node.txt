@@ -1,0 +1,12 @@
+▶️ Task 7 — Test Node Lambda
+
+Test event:
+
+        {
+          "queryStringParameters": {
+            "name": "Malgus"
+          }
+        }
+
+✅ Expected Result  "HELLO MALGUS FROM NODE!"
+
