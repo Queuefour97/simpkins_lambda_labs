@@ -1,5 +1,11 @@
-terraform.tfstate
-terraform.tfstate.backup
+# Terraform provider binaries — huge, re-downloaded by terraform init
 .terraform/
 .terraform.lock.hcl
-lambda/*.zip
+
+# State files — contain sensitive AWS account info
+terraform.tfstate
+terraform.tfstate.backup
+
+# Generated zip files
+lambda/node.zip
+lambda/python.zip
